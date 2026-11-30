@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:31:31.294Z",
+  "generatedAt": "2026-11-30T05:01:21.335Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -198,26 +198,6 @@
       "day": 5,
       "weekLabel": "土",
       "courtName": "テニスコート(テニスコート４)",
-      "timeFrom": 840,
-      "timeTo": 900
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2026,
-      "month": 12,
-      "day": 5,
-      "weekLabel": "土",
-      "courtName": "テニスコート(テニスコート４)",
-      "timeFrom": 900,
-      "timeTo": 960
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2026,
-      "month": 12,
-      "day": 5,
-      "weekLabel": "土",
-      "courtName": "テニスコート(テニスコート４)",
       "timeFrom": 960,
       "timeTo": 1020
     },
@@ -227,39 +207,9 @@
       "month": 12,
       "day": 6,
       "weekLabel": "日",
-      "courtName": "テニスコート(テニスコート３)",
-      "timeFrom": 540,
-      "timeTo": 600
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2026,
-      "month": 12,
-      "day": 6,
-      "weekLabel": "日",
-      "courtName": "テニスコート(テニスコート３)",
-      "timeFrom": 600,
-      "timeTo": 660
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2026,
-      "month": 12,
-      "day": 6,
-      "weekLabel": "日",
       "courtName": "テニスコート(テニスコート４)",
       "timeFrom": 840,
       "timeTo": 900
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2026,
-      "month": 12,
-      "day": 6,
-      "weekLabel": "日",
-      "courtName": "テニスコート(テニスコート４)",
-      "timeFrom": 900,
-      "timeTo": 960
     },
     {
       "facilityName": "汐井公園",
@@ -328,36 +278,6 @@
       "day": 5,
       "weekLabel": "土",
       "courtName": "テニス場(2番コート)",
-      "timeFrom": 900,
-      "timeTo": 960
-    },
-    {
-      "facilityName": "西南杜の湖畔公園",
-      "year": 2026,
-      "month": 12,
-      "day": 5,
-      "weekLabel": "土",
-      "courtName": "テニス場(2番コート)",
-      "timeFrom": 960,
-      "timeTo": 1020
-    },
-    {
-      "facilityName": "西南杜の湖畔公園",
-      "year": 2026,
-      "month": 12,
-      "day": 5,
-      "weekLabel": "土",
-      "courtName": "テニス場(4番コート)",
-      "timeFrom": 900,
-      "timeTo": 960
-    },
-    {
-      "facilityName": "西南杜の湖畔公園",
-      "year": 2026,
-      "month": 12,
-      "day": 5,
-      "weekLabel": "土",
-      "courtName": "テニス場(4番コート)",
       "timeFrom": 960,
       "timeTo": 1020
     }
