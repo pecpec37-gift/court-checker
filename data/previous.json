@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:01:25.667Z",
+  "generatedAt": "2026-12-02T05:31:12.474Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -184,6 +184,16 @@
   ],
   "slots": [
     {
+      "facilityName": "舞鶴公園",
+      "year": 2026,
+      "month": 12,
+      "day": 20,
+      "weekLabel": "日",
+      "courtName": "テニスコート（1番コート）",
+      "timeFrom": 420,
+      "timeTo": 480
+    },
+    {
       "facilityName": "汐井公園",
       "year": 2026,
       "month": 12,
@@ -232,6 +242,26 @@
       "courtName": "テニスコート(テニスコート２)",
       "timeFrom": 720,
       "timeTo": 780
+    },
+    {
+      "facilityName": "汐井公園",
+      "year": 2026,
+      "month": 12,
+      "day": 19,
+      "weekLabel": "土",
+      "courtName": "テニスコート(テニスコート３)",
+      "timeFrom": 720,
+      "timeTo": 780
+    },
+    {
+      "facilityName": "汐井公園",
+      "year": 2026,
+      "month": 12,
+      "day": 19,
+      "weekLabel": "土",
+      "courtName": "テニスコート(テニスコート３)",
+      "timeFrom": 780,
+      "timeTo": 840
     },
     {
       "facilityName": "汐井公園",
