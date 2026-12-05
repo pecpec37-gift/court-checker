@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:31:45.683Z",
+  "generatedAt": "2026-12-05T06:01:40.603Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -202,26 +202,6 @@
       "courtName": "テニスコート（1番コート）",
       "timeFrom": 480,
       "timeTo": 540
-    },
-    {
-      "facilityName": "舞鶴公園",
-      "year": 2026,
-      "month": 12,
-      "day": 20,
-      "weekLabel": "日",
-      "courtName": "テニスコート（1番コート）",
-      "timeFrom": 840,
-      "timeTo": 900
-    },
-    {
-      "facilityName": "舞鶴公園",
-      "year": 2026,
-      "month": 12,
-      "day": 20,
-      "weekLabel": "日",
-      "courtName": "テニスコート（1番コート）",
-      "timeFrom": 900,
-      "timeTo": 960
     },
     {
       "facilityName": "舞鶴公園",
