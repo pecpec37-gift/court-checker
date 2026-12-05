@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:01:40.603Z",
+  "generatedAt": "2026-12-05T06:31:14.737Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -202,16 +202,6 @@
       "courtName": "テニスコート（1番コート）",
       "timeFrom": 480,
       "timeTo": 540
-    },
-    {
-      "facilityName": "舞鶴公園",
-      "year": 2026,
-      "month": 12,
-      "day": 26,
-      "weekLabel": "土",
-      "courtName": "テニスコート（2番コート）",
-      "timeFrom": 660,
-      "timeTo": 720
     },
     {
       "facilityName": "汐井公園",
