@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:31:18.844Z",
+  "generatedAt": "2026-12-09T05:01:32.743Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -38,6 +38,10 @@
       "date": "2027-01-03"
     },
     {
+      "facilityName": "舞鶴公園",
+      "date": "2027-01-09"
+    },
+    {
       "facilityName": "汐井公園",
       "date": "2026-12-12"
     },
@@ -74,6 +78,10 @@
       "date": "2027-01-03"
     },
     {
+      "facilityName": "汐井公園",
+      "date": "2027-01-09"
+    },
+    {
       "facilityName": "西南杜の湖畔公園",
       "date": "2026-12-12"
     },
@@ -110,7 +118,7 @@
       "date": "2027-01-03"
     },
     {
-      "facilityName": "舞鶴公園",
+      "facilityName": "西南杜の湖畔公園",
       "date": "2027-01-09"
     },
     {
@@ -130,8 +138,8 @@
       "date": "2027-01-17"
     },
     {
-      "facilityName": "汐井公園",
-      "date": "2027-01-09"
+      "facilityName": "舞鶴公園",
+      "date": "2027-01-23"
     },
     {
       "facilityName": "汐井公園",
@@ -150,8 +158,8 @@
       "date": "2027-01-17"
     },
     {
-      "facilityName": "西南杜の湖畔公園",
-      "date": "2027-01-09"
+      "facilityName": "汐井公園",
+      "date": "2027-01-23"
     },
     {
       "facilityName": "西南杜の湖畔公園",
@@ -168,6 +176,10 @@
     {
       "facilityName": "西南杜の湖畔公園",
       "date": "2027-01-17"
+    },
+    {
+      "facilityName": "西南杜の湖畔公園",
+      "date": "2027-01-23"
     }
   ],
   "slots": [
@@ -200,16 +212,6 @@
       "courtName": "テニスコート(テニスコート３)",
       "timeFrom": 960,
       "timeTo": 1020
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2026,
-      "month": 12,
-      "day": 13,
-      "weekLabel": "日",
-      "courtName": "テニスコート(テニスコート３)",
-      "timeFrom": 720,
-      "timeTo": 780
     },
     {
       "facilityName": "汐井公園",
@@ -260,16 +262,6 @@
       "courtName": "テニス場(4番コート)",
       "timeFrom": 720,
       "timeTo": 780
-    },
-    {
-      "facilityName": "西南杜の湖畔公園",
-      "year": 2026,
-      "month": 12,
-      "day": 19,
-      "weekLabel": "土",
-      "courtName": "テニス場(3番コート)",
-      "timeFrom": 540,
-      "timeTo": 600
     }
   ]
 }
