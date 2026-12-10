@@ -1,6 +1,6 @@
 {
-  "sentDate": "2026-12-09",
-  "generatedAt": "2026-12-09T05:31:10.620Z",
+  "sentDate": "2026-12-10",
+  "generatedAt": "2026-12-10T05:31:27.376Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -43,6 +43,10 @@
       "date": "2027-01-09"
     },
     {
+      "facilityName": "舞鶴公園",
+      "date": "2027-01-10"
+    },
+    {
       "facilityName": "汐井公園",
       "date": "2026-12-12"
     },
@@ -83,6 +87,10 @@
       "date": "2027-01-09"
     },
     {
+      "facilityName": "汐井公園",
+      "date": "2027-01-10"
+    },
+    {
       "facilityName": "西南杜の湖畔公園",
       "date": "2026-12-12"
     },
@@ -123,7 +131,7 @@
       "date": "2027-01-09"
     },
     {
-      "facilityName": "舞鶴公園",
+      "facilityName": "西南杜の湖畔公園",
       "date": "2027-01-10"
     },
     {
@@ -143,8 +151,8 @@
       "date": "2027-01-23"
     },
     {
-      "facilityName": "汐井公園",
-      "date": "2027-01-10"
+      "facilityName": "舞鶴公園",
+      "date": "2027-01-24"
     },
     {
       "facilityName": "汐井公園",
@@ -163,8 +171,8 @@
       "date": "2027-01-23"
     },
     {
-      "facilityName": "西南杜の湖畔公園",
-      "date": "2027-01-10"
+      "facilityName": "汐井公園",
+      "date": "2027-01-24"
     },
     {
       "facilityName": "西南杜の湖畔公園",
@@ -181,9 +189,23 @@
     {
       "facilityName": "西南杜の湖畔公園",
       "date": "2027-01-23"
+    },
+    {
+      "facilityName": "西南杜の湖畔公園",
+      "date": "2027-01-24"
     }
   ],
   "slots": [
+    {
+      "facilityName": "舞鶴公園",
+      "year": 2026,
+      "month": 12,
+      "day": 12,
+      "weekLabel": "土",
+      "courtName": "テニスコート（1番コート）",
+      "timeFrom": 960,
+      "timeTo": 1020
+    },
     {
       "facilityName": "舞鶴公園",
       "year": 2026,
@@ -278,11 +300,11 @@
       "facilityName": "西南杜の湖畔公園",
       "year": 2026,
       "month": 12,
-      "day": 12,
-      "weekLabel": "土",
-      "courtName": "テニス場(4番コート)",
-      "timeFrom": 720,
-      "timeTo": 780
+      "day": 20,
+      "weekLabel": "日",
+      "courtName": "テニス場(1番コート)",
+      "timeFrom": 900,
+      "timeTo": 960
     }
   ]
 }
