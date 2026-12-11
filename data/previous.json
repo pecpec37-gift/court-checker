@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:01:28.340Z",
+  "generatedAt": "2026-12-11T05:31:22.753Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -199,6 +199,16 @@
       "facilityName": "舞鶴公園",
       "year": 2026,
       "month": 12,
+      "day": 12,
+      "weekLabel": "土",
+      "courtName": "テニスコート（3番コート）",
+      "timeFrom": 540,
+      "timeTo": 600
+    },
+    {
+      "facilityName": "舞鶴公園",
+      "year": 2026,
+      "month": 12,
       "day": 19,
       "weekLabel": "土",
       "courtName": "テニスコート（2番コート）",
@@ -251,7 +261,67 @@
       "month": 12,
       "day": 20,
       "weekLabel": "日",
+      "courtName": "テニスコート(テニスコート２)",
+      "timeFrom": 540,
+      "timeTo": 600
+    },
+    {
+      "facilityName": "汐井公園",
+      "year": 2026,
+      "month": 12,
+      "day": 20,
+      "weekLabel": "日",
+      "courtName": "テニスコート(テニスコート２)",
+      "timeFrom": 600,
+      "timeTo": 660
+    },
+    {
+      "facilityName": "汐井公園",
+      "year": 2026,
+      "month": 12,
+      "day": 20,
+      "weekLabel": "日",
+      "courtName": "テニスコート(テニスコート２)",
+      "timeFrom": 660,
+      "timeTo": 720
+    },
+    {
+      "facilityName": "汐井公園",
+      "year": 2026,
+      "month": 12,
+      "day": 20,
+      "weekLabel": "日",
       "courtName": "テニスコート(テニスコート４)",
+      "timeFrom": 960,
+      "timeTo": 1020
+    },
+    {
+      "facilityName": "汐井公園",
+      "year": 2026,
+      "month": 12,
+      "day": 27,
+      "weekLabel": "日",
+      "courtName": "テニスコート(テニスコート３)",
+      "timeFrom": 540,
+      "timeTo": 600
+    },
+    {
+      "facilityName": "西南杜の湖畔公園",
+      "year": 2026,
+      "month": 12,
+      "day": 20,
+      "weekLabel": "日",
+      "courtName": "テニス場(1番コート)",
+      "timeFrom": 600,
+      "timeTo": 660
+    },
+    {
+      "facilityName": "西南杜の湖畔公園",
+      "year": 2026,
+      "month": 12,
+      "day": 20,
+      "weekLabel": "日",
+      "courtName": "テニス場(2番コート)",
       "timeFrom": 960,
       "timeTo": 1020
     }
