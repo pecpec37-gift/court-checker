@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:31:47.493Z",
+  "generatedAt": "2026-12-21T06:01:31.427Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -670,36 +670,6 @@
       "courtName": "テニスコート(テニスコート４)",
       "timeFrom": 960,
       "timeTo": 1020
-    },
-    {
-      "facilityName": "西南杜の湖畔公園",
-      "year": 2027,
-      "month": 1,
-      "day": 24,
-      "weekLabel": "日",
-      "courtName": "テニス場(3番コート)",
-      "timeFrom": 540,
-      "timeTo": 600
-    },
-    {
-      "facilityName": "西南杜の湖畔公園",
-      "year": 2027,
-      "month": 1,
-      "day": 24,
-      "weekLabel": "日",
-      "courtName": "テニス場(3番コート)",
-      "timeFrom": 600,
-      "timeTo": 660
-    },
-    {
-      "facilityName": "西南杜の湖畔公園",
-      "year": 2027,
-      "month": 1,
-      "day": 24,
-      "weekLabel": "日",
-      "courtName": "テニス場(3番コート)",
-      "timeFrom": 660,
-      "timeTo": 720
     }
   ]
 }
