@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:31:41.844Z",
+  "generatedAt": "2026-12-23T06:01:29.202Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -204,36 +204,6 @@
       "timeTo": 960
     },
     {
-      "facilityName": "舞鶴公園",
-      "year": 2027,
-      "month": 1,
-      "day": 16,
-      "weekLabel": "土",
-      "courtName": "テニスコート（2番コート）",
-      "timeFrom": 660,
-      "timeTo": 720
-    },
-    {
-      "facilityName": "舞鶴公園",
-      "year": 2027,
-      "month": 1,
-      "day": 16,
-      "weekLabel": "土",
-      "courtName": "テニスコート（2番コート）",
-      "timeFrom": 720,
-      "timeTo": 780
-    },
-    {
-      "facilityName": "舞鶴公園",
-      "year": 2027,
-      "month": 1,
-      "day": 23,
-      "weekLabel": "土",
-      "courtName": "テニスコート（1番コート）",
-      "timeFrom": 660,
-      "timeTo": 720
-    },
-    {
       "facilityName": "汐井公園",
       "year": 2026,
       "month": 12,
@@ -459,46 +429,6 @@
       "month": 1,
       "day": 11,
       "weekLabel": "月",
-      "courtName": "テニスコート(テニスコート３)",
-      "timeFrom": 780,
-      "timeTo": 840
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 11,
-      "weekLabel": "月",
-      "courtName": "テニスコート(テニスコート３)",
-      "timeFrom": 840,
-      "timeTo": 900
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 11,
-      "weekLabel": "月",
-      "courtName": "テニスコート(テニスコート３)",
-      "timeFrom": 900,
-      "timeTo": 960
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 11,
-      "weekLabel": "月",
-      "courtName": "テニスコート(テニスコート３)",
-      "timeFrom": 960,
-      "timeTo": 1020
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 11,
-      "weekLabel": "月",
       "courtName": "テニスコート(テニスコート４)",
       "timeFrom": 960,
       "timeTo": 1020
@@ -510,26 +440,6 @@
       "day": 16,
       "weekLabel": "土",
       "courtName": "テニスコート(テニスコート２)",
-      "timeFrom": 960,
-      "timeTo": 1020
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 16,
-      "weekLabel": "土",
-      "courtName": "テニスコート(テニスコート４)",
-      "timeFrom": 900,
-      "timeTo": 960
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 16,
-      "weekLabel": "土",
-      "courtName": "テニスコート(テニスコート４)",
       "timeFrom": 960,
       "timeTo": 1020
     },
@@ -552,26 +462,6 @@
       "courtName": "テニスコート(テニスコート４)",
       "timeFrom": 960,
       "timeTo": 1020
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 23,
-      "weekLabel": "土",
-      "courtName": "テニスコート(テニスコート４)",
-      "timeFrom": 540,
-      "timeTo": 600
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 23,
-      "weekLabel": "土",
-      "courtName": "テニスコート(テニスコート４)",
-      "timeFrom": 600,
-      "timeTo": 660
     },
     {
       "facilityName": "西南杜の湖畔公園",
@@ -612,46 +502,6 @@
       "courtName": "テニス場(2番コート)",
       "timeFrom": 660,
       "timeTo": 720
-    },
-    {
-      "facilityName": "西南杜の湖畔公園",
-      "year": 2027,
-      "month": 1,
-      "day": 17,
-      "weekLabel": "日",
-      "courtName": "テニス場(1番コート)",
-      "timeFrom": 780,
-      "timeTo": 840
-    },
-    {
-      "facilityName": "舞鶴公園",
-      "year": 2027,
-      "month": 1,
-      "day": 30,
-      "weekLabel": "土",
-      "courtName": "テニスコート（1番コート）",
-      "timeFrom": 600,
-      "timeTo": 660
-    },
-    {
-      "facilityName": "舞鶴公園",
-      "year": 2027,
-      "month": 1,
-      "day": 30,
-      "weekLabel": "土",
-      "courtName": "テニスコート（1番コート）",
-      "timeFrom": 660,
-      "timeTo": 720
-    },
-    {
-      "facilityName": "舞鶴公園",
-      "year": 2027,
-      "month": 1,
-      "day": 30,
-      "weekLabel": "土",
-      "courtName": "テニスコート（1番コート）",
-      "timeFrom": 720,
-      "timeTo": 780
     },
     {
       "facilityName": "汐井公園",
