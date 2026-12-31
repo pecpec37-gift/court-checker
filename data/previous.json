@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:31:12.397Z",
+  "generatedAt": "2026-12-31T05:01:29.902Z",
   "coveredDates": [
     {
       "facilityName": "舞鶴公園",
@@ -46,6 +46,10 @@
       "date": "2027-01-30"
     },
     {
+      "facilityName": "舞鶴公園",
+      "date": "2027-01-31"
+    },
+    {
       "facilityName": "汐井公園",
       "date": "2027-01-01"
     },
@@ -90,6 +94,10 @@
       "date": "2027-01-30"
     },
     {
+      "facilityName": "汐井公園",
+      "date": "2027-01-31"
+    },
+    {
       "facilityName": "西南杜の湖畔公園",
       "date": "2027-01-01"
     },
@@ -134,7 +142,7 @@
       "date": "2027-01-30"
     },
     {
-      "facilityName": "舞鶴公園",
+      "facilityName": "西南杜の湖畔公園",
       "date": "2027-01-31"
     },
     {
@@ -154,8 +162,8 @@
       "date": "2027-02-13"
     },
     {
-      "facilityName": "汐井公園",
-      "date": "2027-01-31"
+      "facilityName": "舞鶴公園",
+      "date": "2027-02-14"
     },
     {
       "facilityName": "汐井公園",
@@ -174,8 +182,8 @@
       "date": "2027-02-13"
     },
     {
-      "facilityName": "西南杜の湖畔公園",
-      "date": "2027-01-31"
+      "facilityName": "汐井公園",
+      "date": "2027-02-14"
     },
     {
       "facilityName": "西南杜の湖畔公園",
@@ -192,19 +200,13 @@
     {
       "facilityName": "西南杜の湖畔公園",
       "date": "2027-02-13"
+    },
+    {
+      "facilityName": "西南杜の湖畔公園",
+      "date": "2027-02-14"
     }
   ],
   "slots": [
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 9,
-      "weekLabel": "土",
-      "courtName": "テニスコート(テニスコート２)",
-      "timeFrom": 720,
-      "timeTo": 780
-    },
     {
       "facilityName": "汐井公園",
       "year": 2027,
@@ -302,16 +304,6 @@
       "day": 16,
       "weekLabel": "土",
       "courtName": "テニスコート(テニスコート２)",
-      "timeFrom": 960,
-      "timeTo": 1020
-    },
-    {
-      "facilityName": "汐井公園",
-      "year": 2027,
-      "month": 1,
-      "day": 17,
-      "weekLabel": "日",
-      "courtName": "テニスコート(テニスコート４)",
       "timeFrom": 960,
       "timeTo": 1020
     },
